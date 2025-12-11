@@ -14,4 +14,6 @@ configuration "library" {
     importPaths "chimpfella/" "chimpfella/measurement/"
 }
 
-
+configuration "unittest" {
+    dflags "-preview=dip1000"
+}
